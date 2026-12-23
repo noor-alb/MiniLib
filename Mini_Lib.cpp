@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
-//Noor Albarasy
-// 220221096
+//Noor Albarasy & Maram Matar
+// 220221096 & 220220822
 using namespace std;
 
 const int MAX_BOOKS = 20;
